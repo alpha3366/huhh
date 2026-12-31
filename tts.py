@@ -7,12 +7,12 @@ def call(path,key,body=None):
 names=[m['name'] for m in call('models?pageSize=1000',keys[0])['models'] if 'tts' in m['name']]
 names.sort(key=lambda n:('flash' in n,n),reverse=True);print('tts models',names)
 VOICE={'meher':('Leda','a frightened young girl, soft and close, telling a secret'),'ammi':('Kore','a calm, warm but tense village mother'),'khala':('Gacrux','an old sinister witch, slow, hungry, menacing')}
-os.makedirs('voice',exist_ok=True);missing=[];n=0
+os.makedirs('voice2',exist_ok=True);missing=[];n=0
 for l in json.load(open('lines.json')):
-    f=f"voice/{l['id']:02d}.wav"
+    f=f"voice2/{l['id']:02d}.wav"
     if os.path.exists(f):continue
     v,style=VOICE[l['who']]
-    body={'contents':[{'parts':[{'text':f"Read this Urdu line as {style}. Say only the line:\n{l['text']}"}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':v}}}}}
+    body={'contents':[{'parts':[{'text':l['text']}]}],'generationConfig':{'responseModalities':['AUDIO'],'speechConfig':{'voiceConfig':{'prebuiltVoiceConfig':{'voiceName':v}}}}}
     ok=False
     for attempt in range(8):
         m=names[(attempt//4)%len(names)];k=keys[n%len(keys)];n+=1
