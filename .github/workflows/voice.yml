@@ -1,0 +1,19 @@
+name: voice
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tts.py
+        env:
+          GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
+          GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+      - run: |
+          git config user.name voice-bot
+          git config user.email voice-bot@users.noreply.github.com
+          git add voice 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Add Gemini voice lines" && git push)
