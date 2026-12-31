@@ -15,5 +15,5 @@ jobs:
       - run: |
           git config user.name voice-bot
           git config user.email voice-bot@users.noreply.github.com
-          git add voice 2>/dev/null || true
+          git add voice2 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Add Gemini voice lines" && git push)
