@@ -1,97 +1,135 @@
 [
  {
   "id": 1,
-  "who": "meher",
-  "text": "یا اللہ، میری امی کے کان کبھی ٹھیک نہ ہوں۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. whispering a prayer, voice trembling, close to tears.",
+  "text": "یا اللہ، میری امی کے کان کبھی ٹھیک نہ ہوں۔",
+  "voice": "Leda"
  },
  {
   "id": 2,
-  "who": "meher",
-  "text": "میری دھڑکن سن لی، تو مجھے کھا جائیں گی۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. terrified whisper, breath shaking.",
+  "text": "میری دھڑکن سن لی، تو مجھے کھا جائیں گی۔",
+  "voice": "Leda"
  },
  {
   "id": 4,
-  "who": "meher",
-  "text": "میرا گاؤں مردوں کا ہے۔ سب کی سانس نہیں ہے۔ امی کی بھی نہیں۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. hushed and scared, as if the dead might hear.",
+  "text": "میرا گاؤں مردوں کا ہے۔ سب کی سانس نہیں ہے۔ امی کی بھی نہیں۔",
+  "voice": "Leda"
  },
  {
   "id": 5,
-  "who": "meher",
-  "text": "امی جب مجھے گلے لگاتی ہیں، تو میں سانس بند کر لیتی ہوں۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. soft and tearful, holding her breath at the end.",
+  "text": "امی جب مجھے گلے لگاتی ہیں، تو میں سانس بند کر لیتی ہوں۔",
+  "voice": "Leda"
  },
  {
   "id": 6,
-  "who": "meher",
-  "text": "امی مجھے ہر تین مہینے بعد نئے گھنگرو لا دیتی ہیں۔ میں سوچتی تھی، پیار سے دیتی ہوں گی۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. warm and innocent at first, then hurt and doubtful.",
+  "text": "امی مجھے ہر تین مہینے بعد نئے گھنگرو لا دیتی ہیں۔ میں سوچتی تھی، پیار سے دیتی ہوں گی۔",
+  "voice": "Leda"
  },
  {
   "id": 7,
-  "who": "meher",
-  "text": "میں گھنگرو سے پائل بنا کر پہن لیتی۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. small, shy, a little proud.",
+  "text": "میں گھنگرو سے پائل بنا کر پہن لیتی۔",
+  "voice": "Leda"
  },
  {
   "id": 9,
-  "who": "meher",
-  "text": "کل باہر میرے گھنگرو ٹوٹ گئے۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. sudden alarm, voice breaking.",
+  "text": "کل باہر میرے گھنگرو ٹوٹ گئے۔",
+  "voice": "Leda"
  },
  {
   "id": 10,
-  "who": "meher",
-  "text": "میری سانس کی آواز کسی نے سن لی۔ پیچھے کوئی کھڑا تھا۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. frightened whisper, uneasy.",
+  "text": "میری سانس کی آواز کسی نے سن لی۔ پیچھے کوئی کھڑا تھا۔",
+  "voice": "Leda"
  },
  {
   "id": 11,
-  "who": "meher",
-  "text": "میں گھر بھاگ کر آئی۔ میرا چہرہ کسی نے نہیں دیکھا تھا۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. breathless, panting from running, panicked.",
+  "text": "میں گھر بھاگ کر آئی۔ میرا چہرہ کسی نے نہیں دیکھا تھا۔",
+  "voice": "Leda"
  },
  {
   "id": 12,
-  "who": "khala",
-  "text": "اے گھنگی! آج تو تیرے گھر دعوت ہے۔"
+  "speaker": "Khala",
+  "style": "An old hungry village witch. Natural spoken Urdu. sing-song, hungry, delighted and cruel.",
+  "text": "اے بہری! آج تو تیرے گھر دعوت ہے۔",
+  "voice": "Gacrux"
  },
  {
   "id": 13,
-  "who": "khala",
-  "text": "رابعہ نے بتایا، ایک انسان تمہارے گھر کی طرف بھاگا ہے۔"
+  "speaker": "Khala",
+  "style": "An old hungry village witch. Natural spoken Urdu. slow menacing purr, sniffing between words.",
+  "text": "رابعہ نے بتایا، ایک انسان تمہارے گھر کی طرف بھاگا ہے۔",
+  "voice": "Gacrux"
  },
  {
   "id": 14,
-  "who": "ammi",
-  "text": "یہاں کوئی انسان نہیں۔"
+  "speaker": "Ami",
+  "style": "A village mother, loving, hiding fear. Natural spoken Urdu. firm and loud, but the voice shakes underneath.",
+  "text": "یہاں کوئی انسان نہیں۔",
+  "voice": "Kore"
  },
  {
   "id": 16,
-  "who": "khala",
-  "text": "یہ دھک دھک کہاں سے آ رہی ہے؟"
+  "speaker": "Khala",
+  "style": "An old hungry village witch. Natural spoken Urdu. sharp, sudden suspicion, a real question.",
+  "text": "یہ دھک دھک کہاں سے آ رہی ہے؟",
+  "voice": "Gacrux"
  },
  {
   "id": 17,
-  "who": "ammi",
-  "text": "میرے ہاون سے۔ دعوت کرنے آئی ہے، تو مسالہ بھی کوٹ دے۔"
+  "speaker": "Ami",
+  "style": "A village mother, loving, hiding fear. Natural spoken Urdu. sharp, fast, angry, hiding panic.",
+  "text": "میرے ہاون سے۔",
+  "voice": "Kore"
  },
  {
   "id": 18,
-  "who": "meher",
-  "text": "خالہ چلی گئی۔"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. a shaky breath of relief, barely a whisper.",
+  "text": "خالہ چلی گئی۔",
+  "voice": "Leda"
  },
  {
   "id": 19,
-  "who": "ammi",
-  "text": "پگلی، آج تو سانس لے لے۔"
+  "speaker": "Ami",
+  "style": "A village mother, loving, hiding fear. Natural spoken Urdu. crying softly with love and relief.",
+  "text": "پگلی، آج تو سانس لے لے۔",
+  "voice": "Kore"
  },
  {
   "id": 20,
-  "who": "meher",
-  "text": "امی... آپ کو کب سے پتہ ہے؟"
+  "speaker": "Mehar",
+  "style": "A frightened young village girl in Pakistan. Natural spoken Urdu, real emotion. shocked, crying, voice rising into a real question.",
+  "text": "امی... آپ کو کب سے پتہ ہے؟",
+  "voice": "Leda"
  },
  {
   "id": 21,
-  "who": "ammi",
-  "text": "پگلی، تمہیں بڑا کس نے کیا ہے؟"
+  "speaker": "Ami",
+  "style": "A village mother, loving, hiding fear. Natural spoken Urdu. tender, smiling through tears.",
+  "text": "پگلی، تمہیں بڑا کس نے کیا ہے؟",
+  "voice": "Kore"
  },
  {
   "id": 23,
-  "who": "khala",
-  "text": "اور تمہیں جھوٹ بولنا کس نے سکھایا، گھنگی؟"
+  "speaker": "Khala",
+  "style": "An old hungry village witch. Natural spoken Urdu. quiet, calm and deadly, rising at the end as a question.",
+  "text": "اور تمہیں جھوٹ بولنا کس نے سکھایا، بہری؟",
+  "voice": "Gacrux"
  }
 ]
